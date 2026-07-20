@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Rabbia Mehtab 👋
 
-<!--
-**rabbiamehtab55-blip/rabbiamehtab55-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a Data Science & Analytics learner passionate about data, Python, Excel, Power BI, and Machine Learning.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Excel
+- Power BI
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with Me
+- LinkedIn: https://www.linkedin.com/in/rabbia-mehtab
+- Kaggle: https://www.kaggle.com/rabbiamehtab2026
+- Medium: https://medium.com/@rabbiamehtab55
