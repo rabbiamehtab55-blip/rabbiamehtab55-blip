@@ -1,7 +1,7 @@
 # Hi, I'm Rabbia Mehtab 👋
 
 ## About Me
-I am a Data Science & Analytics learner passionate about data, Python, Excel, Power BI, and Machine Learning.
+I am a Data Science & Analytics learner passionate about Python, Excel, Power BI, Machine Learning, and Data Analysis.
 
 ## Skills
 - Python
